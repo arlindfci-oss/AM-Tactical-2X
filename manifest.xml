@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application
+        id="7f4a2e6c9b1d4a3f8c2e6b5a1d9f0c31"
+        type="watchface"
+        name="@Strings.AppName"
+        entry="AMTactical2XApp"
+        minApiLevel="4.1.1">
+        <iq:products>
+            <iq:product id="instinct2x"/>
+        </iq:products>
+        <iq:permissions/>
+    </iq:application>
+</iq:manifest>
